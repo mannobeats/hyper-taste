@@ -124,7 +124,8 @@ break). Expect callers to depend on everything observable, not only what you doc
   irreversible or outward step they haven't authorized (when they said "ship", that is
   authorized).
 
-Restructuring or cleaning up code that already works is `refactor`.
+Before handing the change over, `deslop` removes AI-generated slop from the diff. Restructuring
+code that already works is `refactor`; finding bugs in it is `review`.
 
 ## Done when
 

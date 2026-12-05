@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "hyper-taste",
-      "version": "4.2.0",
+      "version": "4.3.0",
       "source": "./",
       "description": "Every Hyper Taste skill in one install: plan, design and build apps for the Mac, the web and phones without slop - from brief to shipped, reusing what exists.",
       "homepage": "https://github.com/mannobeats/hyper-taste",
@@ -58,7 +58,7 @@
     },
     {
       "name": "build",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "source": "./",
       "description": "How to write code in any project so it stays one coherent system - read the code first, reuse what exists, build in thin tested slices, check the official docs, and finish every part a change touches.",
       "homepage": "https://github.com/mannobeats/hyper-taste/tree/main/skills/build",
@@ -89,6 +89,18 @@
       "license": "MIT",
       "skills": [
         "./skills/debug"
+      ],
+      "commands": []
+    },
+    {
+      "name": "deslop",
+      "version": "1.0.0",
+      "source": "./",
+      "description": "Remove AI-generated code slop and clean up code style.",
+      "homepage": "https://github.com/mannobeats/hyper-taste/tree/main/skills/deslop",
+      "license": "MIT",
+      "skills": [
+        "./skills/deslop"
       ],
       "commands": []
     },
@@ -228,7 +240,7 @@
     },
     {
       "name": "start-here",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "source": "./",
       "description": "Start here to build software with Hyper Taste - picks the next skill for where the work is, from idea to shipped app (Mac, web or phone), and says which comes after.",
       "homepage": "https://github.com/mannobeats/hyper-taste/tree/main/skills/start-here",

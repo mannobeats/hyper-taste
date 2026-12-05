@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.3.0] - 2026-12-04
+
+- **deslop 1.0.0:** remove AI-generated code slop from the branch's diff - comments, abnormal
+  defensive checks, `any` casts, deep nesting - with behavior unchanged and a 1-3 sentence summary.
+- **build 1.1.1:** points at `deslop` when handing over a change, next to `refactor` and `review`.
+- **start-here 1.1.1:** routes a branch with AI slop in its diff to `deslop`.
+
 ## [4.2.0] - 2026-11-18
 
 Agents finish what was asked instead of parking it. Session logs showed agents cutting items

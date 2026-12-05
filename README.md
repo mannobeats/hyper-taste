@@ -40,6 +40,7 @@ Start with `start-here` (`/hyper-taste:start-here`): it names the next skill for
 | [docker-optimize](skills/docker-optimize/SKILL.md) | Dockerfiles and Compose stacks that build fast, ship small, run as non-root and are healthy for real |
 | [review](skills/review/SKILL.md) | Review a diff or audit a repo: every finding with a failing case and the smallest fix |
 | [refactor](skills/refactor/SKILL.md) | Simplify, de-bloat and restructure existing code, one proven step per commit, behavior unchanged |
+| [deslop](skills/deslop/SKILL.md) | Remove AI-generated code slop and clean up code style in the branch's diff |
 | [stop-overthinking](skills/stop-overthinking/SKILL.md) | Ask for it when work goes in circles: a short call on whether it's ready, and the next steps |
 | [improve-loop](skills/improve-loop/SKILL.md) | Work through the backlog one story at a time, unattended if needed |
 | [agents-md](docs/agents-md/README.md) | Keeps AGENTS.md small and every agent in sync |
@@ -117,6 +118,9 @@ Built on ideas from [BAMA](https://github.com/daveebbelaar/bama) by Dave Ebbelaa
 [Ponytail](https://github.com/DietrichGebert/ponytail) by Dietrich Gebert and
 [Stageshow](https://github.com/benjitaylor/skills/tree/main/stageshow) by Benji Taylor and
 [stop-overthinking](https://github.com/davidondrej/skills) by David Ondrej, all MIT.
+
+`deslop` follows [Cursor's plugins](https://github.com/cursor/plugins) `deslop` skill, rewritten
+for Hyper Taste.
 
 ## License
 
