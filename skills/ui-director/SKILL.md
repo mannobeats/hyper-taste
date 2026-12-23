@@ -31,8 +31,9 @@ Your first idea is every model's first idea. Do the thinking a studio would:
 
 1. **Study the world.** Look at 2–3 real products the audience already admires, in this category
    and outside it. Note what each does that nothing else does. Never copy one.
-2. **Write three directions** that differ in kind, not in shade: each from something in the
-   product's world (a ledger, a tide chart, a mixing desk, a boarding pass). Drop the most obvious.
+2. **Write three directions** that differ in kind, not in shade: each from a different part of the
+   product's world (a place, a material, a habit, a moment). Drop the most obvious. A direction
+   that would also suit another product isn't one yet.
 3. **Pick one and write it down** in `DESIGN.md` at the project root:
 
 ```
@@ -40,7 +41,7 @@ Product and person: <what it is, for whom>. They arrive asking: <their question>
 World: <the objects, places, materials around it>.
 Voice: <type, shape, color temperature, motion>, because <a reason from the world>.
 Signature: <the one moment people would screenshot>.
-Obvious version: <what any model would build here, named so you can leave it>.
+Obvious version: <what you'd have built for this product without thinking: its typeface, ground, accent and layout, named so you can leave it>.
 Sample world: <one person, their situation and real-looking data, used everywhere>.
 ```
 
@@ -60,11 +61,11 @@ cut by a crop, a reveal that never fires. Open it and look, as a visitor would:
 
 - Desktop, tablet and phone widths (about 1440, 820, 390), light and dark, reduced motion.
 - Every control once: hover, focus, click, type, the keyboard path. The console stays clean.
-- The largest problem first: composition, then hierarchy, then craft, then polish. Look again
-  after each round. A first render always has problems.
+- The largest problem first: composition, then hierarchy, then craft, then polish. Look again at
+  what you changed, and stop when nothing you'd be embarrassed by is left.
 
-Then get a fresh eye: a subagent that sees only the screenshots and a one-line brief, with the
-review prompt in `references/look.md`. Answer every finding: fix it, or write why it stands.
+A small change needs a look at the screens it touches, not the whole list. For a new landing page
+or a large redesign, also get a fresh eye: `references/look.md`.
 
 ## 4. Hand over
 
@@ -117,11 +118,16 @@ What reads as generated. Each one tells the viewer nobody chose anything.
 - Uppercase tracked labels over every section, "01 /" numbering, arrows on every button.
 - Buzzwords: elevate, seamless, unleash, empower, supercharge, leverage, effortless.
 - The category's stock palette: violet for AI, navy for finance, green for climate.
+- What models reach for now that the glow is out: Geist, Inter or Familjen Grotesk without a
+  reason; near-black, cream, or a pale cool gray, blue or green ground; mono labels; one bright
+  "signal" accent. Fine when the brand already has them or the direction earns them. Otherwise
+  choose again.
 - The tasteful empty page: fine type and rules on a flat ground, nothing drawn, nothing to save.
 
 ## Done when
 
 - The direction in `DESIGN.md` could only describe this product, and the result matches it.
-- You looked at every width and mode and every control, and fixed what you saw.
+- You looked at the screens you touched, at every width and mode, and fixed what you saw.
 - Nothing from Slop, and every hard rule holds.
-- A fresh eye found nothing serious, or each finding is answered.
+- On a new landing page or a large redesign, a fresh eye found nothing serious, or each finding
+  is answered.

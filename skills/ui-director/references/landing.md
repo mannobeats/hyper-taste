@@ -37,10 +37,13 @@ Most of what reads as premium is decided here, and most of it is subtraction.
 - **Few words, set large:** a headline of 3–8 words on 2–3 lines, about 64–112px on desktop, or
   the full width when the type is the image. One line under it, 14 words at most. No paragraph.
 - **Two actions at most:** one primary, the highest-contrast thing on the page, and one quiet. A
-  risk line ("Free for one inbox") only when true.
+  risk line (what it costs to try) only when true.
 - **The picture is the largest thing:** the product at 80% of the content width rising from the
   fold, an object at about 40% of the screen, a phone at its real proportions, or the headline
   itself. Small and boxed is the generated look.
+- **The picture shows what the product does.** For software, that is its own screen or its own data
+  doing the job, readable at a glance. A scene can carry it; a scene on its own is decoration,
+  however well drawn.
 - **The nav:** the name, 3–4 links, the action. On a phone, the name and the action. Heights in
   `svh`/`dvh`, never `vh`.
 
@@ -49,8 +52,8 @@ Most of what reads as premium is decided here, and most of it is subtraction.
 - **Write ten, keep one:** a plain truth, a number, a situation, a promise, a turn. Keep the one
   only this product could say. Never a slogan that could sell anything, never a category line
   ("The all-in-one platform for…").
-- **Speak from the visitor's side:** "Analog warmth, minus the rack." beats "Professional channel
-  strip plugin".
+- **Speak from the visitor's side:** what they get or stop putting up with, never the product's
+  category.
 - **Set as lines:** break where the meaning breaks. A second line may turn the first (quieter tone,
   italic, a block of color): a whole line, never one word.
 - **One metaphor from the product's world, lightly:** the headline, the product's labels, one
@@ -108,7 +111,7 @@ quieter section before it. The ending holds still.
 
 - One action, one label, everywhere, nav included. Say what clicking costs, in one quiet line.
 - Let them try it on the page when the product allows.
-- Proof that is real: named customers, real numbers, product facts ("0 tracking pixels").
+- Proof that is real: named customers, real numbers, facts about the product.
 - Pricing: one or two plans, the recommended one with the firmer edge, not a glow or a "Most
   popular" pill. Or one price as a headline.
 - Footer: a few links and legal on one line. Title, description, Open Graph image, favicon.

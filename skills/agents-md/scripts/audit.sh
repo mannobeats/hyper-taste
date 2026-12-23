@@ -24,7 +24,7 @@ while IFS= read -r f; do
   for n in CLAUDE.md GEMINI.md; do
     [ -e "$d/$n" ] || [ -L "$d/$n" ] || continue
     [ -L "$d/$n" ] && [ "$(readlink "$d/$n")" = AGENTS.md ] && continue
-    head -1 "$d/$n" | grep -qx '@AGENTS.md' && continue
+    [ "$(head -1 "$d/$n")" = '@AGENTS.md' ] && continue
     echo "  WARN $d/$n is neither a link to AGENTS.md nor an @AGENTS.md import: run sync.sh"
   done
 done

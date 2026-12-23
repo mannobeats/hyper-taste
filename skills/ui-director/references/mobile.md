@@ -10,17 +10,16 @@ Add to the block in `DESIGN.md`:
 ```
 App: <product>, for <who>, doing <the primary job>, <how often, where: one hand, on a train, half asleep>.
 They open it asking: <question>. The answer, in one line: <…>.
-Key object: <the session, the booking, the day's wind> and its states.
+Key object: <the one thing they come for> and its states.
 Moments: <the peak>, <how the core flow ends>, <the screen they come back to>.
 Platform: <iOS | Android | both, one language per app>. Stack: <SwiftUI | Compose | Expo/React Native | web>.
 ```
 
 ## The first screen answers the question
 
-- **The answer as the title or the first line:** "7 sends, hardest a V5", "Sail from 11 to 3".
-  Not a greeting, not four stat tiles.
-- **Then the key object, drawn:** the day's wind hour by hour, the grade pyramid, the week's
-  bookings. The largest thing on the screen.
+- **The answer as the title or the first line,** in the words the person would use to tell a
+  friend. Not a greeting, not four stat tiles.
+- **Then the key object, drawn** from its own data. The largest thing on the screen.
 - **Then the list people act on,** with the one action that matters on each row.
 - **One primary action,** labeled, in the bottom third where the thumb is. Never a floating
   button over content.
@@ -75,8 +74,8 @@ feels small, cut or split the screen, don't shrink the text.
 
 ## Showing a phone app on a page
 
-When the job is the app's landing page, the phone is the hero (`landing.md`). Real proportions, the crop under the content, the notification the app sends over empty
-screen, never over a row.
+When the job is the app's landing page, the phone is the hero (`landing.md`). Real proportions,
+the crop under the content, the notification the app sends over empty screen, never over a row.
 
 ## Done when
 
