@@ -1,5 +1,23 @@
 # Changelog
 
+## [4.5.0] - 2026-12-23
+
+The gaps 4.4.0 left open: fixed in the skill where the skill was vague, and in the evals where the
+test was wrong.
+
+- **ui-director 4.2.0:**
+  - Loads for small fixes too: one table, toolbar, card, settings panel or dark theme.
+  - The paywall has its own section in `mobile.md`: one plan on the screen, the rest behind "Other
+    plans", and what happens next.
+  - A list row keeps its one or two most frequent actions on hover instead of hiding them all
+    behind `…`. Detail panels mark the one unusual value. Growth isn't green by default.
+  - A phone home screen leads with the verdict, not the reading. Flows show progress from step one.
+  - On the web, load the typeface you chose. Avenir Next and Gill Sans ship only on Apple devices.
+- **Evals:** the starting pages now come with the stylesheet they link to. The event, supplier and
+  sailing cases give the facts their rubrics ask for. Rubrics no longer fail an error code in a
+  comment, a label centered by its line height, or answers that move on when tapped. The event
+  pair's reference has something to try.
+
 ## [4.4.0] - 2026-12-23
 
 Less for the model to copy, and fewer checks it already does on its own.

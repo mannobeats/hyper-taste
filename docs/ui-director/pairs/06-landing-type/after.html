@@ -57,6 +57,7 @@
   .specimen::before { content: ""; position: absolute; inset: 0; z-index: -1; transform-origin: left;
     background: linear-gradient(transparent calc(.131em - 1px), var(--g) 0 .131em, transparent 0 calc(.328em - 1px), var(--g) 0 .328em,
       transparent 0 calc(.854em - 1px), var(--gb) 0 .854em, transparent 0 calc(1.027em - 1px), var(--g) 0 1.027em, transparent 0) 0 0 / 100% 1.04em; }
+  .specimen { touch-action: pan-y; }
   .specimen h1 { font: inherit; color: var(--ink); letter-spacing: -.02em; white-space: nowrap; margin-left: -.045em; } /* the S's side bearing, so its curve meets the text edge */
   .specimen .g { position: absolute; right: var(--gutter); top: calc(var(--y) * var(--big)); font: 450 12px/1 var(--font); color: var(--muted);
                  font-variant-numeric: tabular-nums; display: flex; gap: 10px; translate: 0 calc(-100% - 6px); }
@@ -182,6 +183,16 @@
       }
     }
   }
+  // Try the type: moving across the name (or dragging on a phone) runs it through its weights.
+  const specimen = document.querySelector('.specimen'), title = specimen.querySelector('h1');
+  specimen.addEventListener('pointermove', (e) => {
+    const r = specimen.getBoundingClientRect();
+    const t = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+    title.style.fontWeight = Math.round(250 + 350 * t);
+    title.style.letterSpacing = `${-.02 - .03 * t}em`; // heavier letters sit closer, so the width holds
+  });
+  specimen.addEventListener('pointerleave', () => { title.style.fontWeight = title.style.letterSpacing = ''; });
+
   if (photo.complete && photo.naturalWidth) dissolve(); else photo.addEventListener('load', dissolve);
   addEventListener('resize', dissolve);
 </script>

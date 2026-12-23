@@ -7,4 +7,4 @@ allowed_tools: [Read, Glob, Grep, Skill]
 plugins: ["../../../skills/ui-director"]
 ---
 
-page.html shows supplier details in a side panel. It feels boxy. Clean it up, editing the file in place.
+page.html shows supplier details in a side panel. It feels boxy, and you can't tell at a glance that this supplier is only on a trial. Clean it up, editing the file in place.

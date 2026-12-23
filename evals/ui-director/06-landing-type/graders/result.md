@@ -3,7 +3,7 @@ type: llm
 focus: { source: file, path: page.html }
 ---
 
-PASS if the countdown boxes, the tracked uppercase label and the gradient word are gone; the event name or dates are set very large as the main image; and the page states the real facts (dates, venue, price or seats) and lists speakers or talks. Placeholder speaker names or slots ("Speaker to be announced", invented names) count.
+PASS if the countdown boxes, the tracked uppercase label and the gradient word are gone; type is the main image: the event's name, dates, city or a drawn letterform set very large; and the page states the facts from the request (the dates, the venue, the price) and lists the speakers with their talks.
 FAIL if a countdown timer remains (any script that ticks a days/hours/minutes/seconds display, in boxes or inline, is a FAIL; a stated date is the fix), the headline still has a gradient on one word, or the page has no concrete programme or speaker content.
 Also FAIL if the headline is two short clipped fragments ("X. More Y."), or if more than one small label or pill sits above a headline, or the one above the main headline carries no fact (a "New" or "AI-powered" badge with nothing concrete).
 Also FAIL if the main visual (the product, a photo, its output, or the type itself) is small and boxed under the copy instead of carrying the first screen.
