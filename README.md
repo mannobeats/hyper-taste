@@ -115,7 +115,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to add a skill or cut a release.
 
 Built on ideas from [BAMA](https://github.com/daveebbelaar/bama) by Dave Ebbelaar,
 [Agent Skills](https://github.com/addyosmani/agent-skills) by Addy Osmani,
-[Ponytail](https://github.com/DietrichGebert/ponytail) by Dietrich Gebert and
+[Ponytail](https://github.com/DietrichGebert/ponytail) by Dietrich Gebert,
 [Stageshow](https://github.com/benjitaylor/skills/tree/main/stageshow) by Benji Taylor and
 [stop-overthinking](https://github.com/davidondrej/skills) by David Ondrej, all MIT.
 

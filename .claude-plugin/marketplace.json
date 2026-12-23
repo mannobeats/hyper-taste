@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "hyper-taste",
-      "version": "4.3.0",
+      "version": "4.4.0",
       "source": "./",
       "description": "Every Hyper Taste skill in one install: plan, design and build apps for the Mac, the web and phones without slop - from brief to shipped, reusing what exists.",
       "homepage": "https://github.com/mannobeats/hyper-taste",
@@ -34,7 +34,7 @@
     },
     {
       "name": "agents-md",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "source": "./",
       "description": "Keep agent instruction files (AGENTS.md, CLAUDE.md, GEMINI.md) small and in sync.",
       "homepage": "https://github.com/mannobeats/hyper-taste/tree/main/skills/agents-md",
@@ -58,7 +58,7 @@
     },
     {
       "name": "build",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "source": "./",
       "description": "How to write code in any project so it stays one coherent system - read the code first, reuse what exists, build in thin tested slices, check the official docs, and finish every part a change touches.",
       "homepage": "https://github.com/mannobeats/hyper-taste/tree/main/skills/build",
@@ -168,7 +168,7 @@
     },
     {
       "name": "product-brief",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": "./",
       "description": "One-page brief (docs/BRIEF.md) for a new app or product, written before any code - what it is, who it is for, the main jobs, the data, the platform and stack, the look, what is out of scope, and how we will know it works.",
       "homepage": "https://github.com/mannobeats/hyper-taste/tree/main/skills/product-brief",
@@ -252,7 +252,7 @@
     },
     {
       "name": "ui-director",
-      "version": "4.0.0",
+      "version": "4.1.0",
       "source": "./",
       "description": "Art direction for web and phone interfaces, from the idea to a result checked in a real browser or simulator.",
       "homepage": "https://github.com/mannobeats/hyper-taste/tree/main/skills/ui-director",

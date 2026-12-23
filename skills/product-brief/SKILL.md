@@ -90,6 +90,6 @@ One sentence: what it is and who it is for.
 
 ## 5. Hand off
 
-Call the Skill tool with `user-stories`, For a product that agents will build over many sessions, also call it with `quality-bar`.
+Call the Skill tool with `user-stories`. For a product that agents will build over many sessions, also call it with `quality-bar`.
 
 Done when `docs/BRIEF.md` exists, fits on one page, and has every section.

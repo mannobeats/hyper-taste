@@ -2,7 +2,8 @@
 
 For admin panels, analytics, CRMs, tables, settings and detail pages, and every app's waits,
 success and failure. Phone apps also read `mobile.md`. The layout comes from the job this
-product does; the template (greeting, four stat cards, a chart, a table) is the obvious version.
+product does. The template dashboard is Slop, so it doesn't count as your obvious version: name
+what you would have built for this product.
 The page column is centered in the main area; a sidebar folds to a rail of icons on tablets.
 
 ## Direction, for an app
@@ -14,25 +15,27 @@ App: <product>, for <who>, doing <the primary job>, <how often>. They open it as
 Key object: <the invoice, the take, the shift…> and its states. Needs attention: <what must jump out, and the one color it gets>.
 Actions: primary "<label>"; frequent <…>; rare <…>; destructive <…>.
 Density: <calm | standard | dense>. Shell: <sidebar | top tabs | queue and detail | canvas>.
-Three directions, each from one thing in the user's world (a ledger, a board, a score, a map); the first idea dropped. Pick: <one>, because <…>.
+Three directions, each from a different part of the user's world; the first idea dropped. Pick: <one>, because <…>.
 Signature: <the key object drawn so the answer is visible at a glance>.
 Voice: <family, radius, accent from the user's world, what red means>. Inside an app the voice is quiet: family, radius, accent and density carry it.
 Moments: <the peak>, <how the core flow ends>, <the screen they come back to>.
 ```
 
-What worked in testing: open invoices drawn as one bar split at "today"; a drum step key that
-lights as loud as its hit; a take's waveform with the removed room noise drawn as grain. Each
-belongs to its product.
+The signature is the key object drawn so its own data does the explaining. If the drawing would
+work for another product's data, keep looking.
 
 ## The first screen answers the question
 
-- **The answer first, in words and numbers:** "€4,120 is overdue across 3 invoices" beats three
-  cards the reader has to add up. One or two big figures, each with its context line.
+- **The answer first, in words and numbers:** one sentence with the figure that matters beats
+  three cards the reader has to add up. One or two big figures, each with its context line.
 - **Then the key object as a view,** the largest thing on the screen: the queue, the board, the
   strip, the map.
 - **Then the work:** the list people act on, with the frequent action on each row.
 
 ## The shell
+
+Starting points, not a recipe. When the direction calls for another structure, build that one: two
+products that share this shell should still not be mistaken for each other.
 
 - **Many sections:** a sidebar. **3–5 views of one thing:** tabs in the top bar. **A queue:** a
   list with the selected item beside it. **One focused job:** one column or a canvas.
@@ -48,6 +51,8 @@ belongs to its product.
 - **Natural widths:** lists, settings and forms 360–600px; wide screens get another column.
 
 ## Let the data decide the form
+
+The form follows the data and the direction. These are good defaults for ordinary records.
 
 - **Tables:** fixed sets become neutral chips. States are words: plain for the ordinary (Paid,
   Sent), a tinted chip only for the one that needs action (Overdue). Numbers right-aligned and
@@ -88,7 +93,7 @@ belongs to its product.
 
 ## Controls that hold their shape
 
-Most "it looks off" is here. Check each in the browser at every width, light and dark.
+Most "it looks off" is here. Look for these in the browser.
 
 - **Nothing touches its edge:** text at least 10px inside any pill, button or highlight, 12px
   inside a card, row or panel, never under an icon. A label that doesn't fit gets shorter, never
@@ -124,7 +129,7 @@ Most "it looks off" is here. Check each in the browser at every width, light and
 - Design at 1440, check 820 and 390 as you go, and 1024 when a sidebar is near its fold.
 - Below about 760px every multi-column layout becomes one column, in the same component: the
   sidebar becomes a top bar or a drawer, stats stack, the side panel moves under the main one.
-- Tables become two-line rows: who and how much, then the detail as plain text
+- Tables become two-line rows: who and how much, then the detail as plain text.
   Nothing important is hover-only.
 - Controls grow to 44px on touch; body and inputs 16px. Phone apps proper: `mobile.md`.
 

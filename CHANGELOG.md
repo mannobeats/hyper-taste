@@ -1,5 +1,24 @@
 # Changelog
 
+## [4.4.0] - 2026-12-23
+
+Less for the model to copy, and fewer checks it already does on its own.
+
+- **ui-director 4.1.0:** example answers are gone from the skill and its references, because agents
+  reused them in unrelated products; each is now a description of what good looks like. Slop names
+  the looks models reach for today (Geist by default, near-black or cream or a pale cool ground,
+  mono labels, one "signal" accent). The app shell and data patterns are marked as starting points,
+  not a recipe. A fresh-eye reviewer is for new landing pages and large redesigns only, and there
+  is no minimum number of review rounds. A landing page's first picture shows what the product
+  does; a scene on its own is decoration.
+- **build 1.1.2:** proving a claim is one short section, and a check that passed isn't repeated on
+  code that hasn't changed. Reuse, tests first and finishing the whole request are as they were.
+- **agents-md 1.1.1:** `audit.sh` no longer depends on a pipe race when it checks for an
+  `@AGENTS.md` import.
+- **product-brief 1.0.1:** wording.
+- **Evals:** four products built from an empty page (a law firm, a reading app, invoicing, a shared
+  garden), and `distinct.mjs`, which lists the typefaces and grounds that repeat between them.
+
 ## [4.3.0] - 2026-12-04
 
 - **deslop 1.0.0:** remove AI-generated code slop from the branch's diff - comments, abnormal

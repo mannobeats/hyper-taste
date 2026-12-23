@@ -16,7 +16,7 @@ labels, gradients, motion), or they play it safe and ship the house style every 
 which people now recognize on sight. UI Director fixes both. The agent studies the product's
 world, writes three directions and keeps one in `DESIGN.md` before any code, builds every screen
 and state, makes one signature moment, then looks at the result with its own browser at every
-width, light and dark, and asks a fresh-eye reviewer before calling it done.
+width, light and dark. New landing pages and large redesigns also get a fresh-eye reviewer.
 
 The skill holds outcomes, not machinery: hard rules that hold for every product (contrast,
 targets, nothing covered or cut, no invented proof), defaults that may be broken with a reason

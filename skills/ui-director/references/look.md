@@ -8,7 +8,7 @@ your tools for "browser", "screenshot", "preview" or "playwright" before decidin
 ## What to look at
 
 Fix the largest visible fault first (composition, then hierarchy, then motion, then polish), and
-look again after each round. Two rounds at least.
+look again at what you changed. Stop when nothing serious is left.
 
 1. **The first screen at desktop width.** Is the picture the largest thing? Could this be any
    product in its category? If yours is the emptier, flatter, busier or more generic version of
@@ -23,9 +23,9 @@ look again after each round. Two rounds at least.
 
 ## A fresh eye
 
-The builder can't see its own work; it remembers what it meant. Before handing over a page that
-sells or a new app screen, start a subagent with only the screenshots, a one-line brief and the
-prompt below. Not your direction, not your reasons. With no subagent, read the screenshots cold
+The builder remembers what it meant. Before handing over a new landing page or a large redesign,
+start one subagent with only the screenshots, a one-line brief and the prompt below. Smaller work
+doesn't need it. Not your direction, not your reasons. With no subagent, read the screenshots cold
 before you read your code again.
 
 > You are reviewing an interface someone else built, from its screenshots and a one-line brief.
