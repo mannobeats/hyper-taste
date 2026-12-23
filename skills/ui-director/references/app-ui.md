@@ -60,6 +60,8 @@ The form follows the data and the direction. These are good defaults for ordinar
   People get a face. Headers quiet: 12px, `ink-3`. First and last columns flush with the edges;
   hover actions sit just before a final amount column, or last when the row ends in text.
   Inactive rows fade to `ink-3` and keep 4.5:1.
+- **Details:** label and value rows on one surface, no box per field. The one value out of the
+  ordinary (a trial, a hold, an overdue date) is the only one marked.
 - **Time:** events over time are a timeline grouped by Today and This week, not a table.
 - **Charts:** categories get different hues at one lightness (the chart tokens); one hue's
   shades only for an ordered scale. The current series solid, the comparison a tint; few
@@ -73,7 +75,8 @@ The form follows the data and the direction. These are good defaults for ordinar
 1. The page's one primary action: a labeled button, always visible.
 2. Frequent tools: icon buttons with tooltips, icon-only only for icons everyone knows (delete,
    more, close, search, share). A bar shows 3–4 labeled actions plus More.
-3. Row actions on hover or focus (swipe or long-press on touch).
+3. The row's one or two most frequent actions, on the row, on hover or focus (swipe or long-press
+   on touch). A lone `…` on every row only moves the clutter behind a click.
 4. Share, filters and date pickers in popovers; rare actions in the `…` menu, destructive last.
 5. A new page only for a real separate task; drawers and inline editing for the rest.
 
@@ -88,7 +91,8 @@ The form follows the data and the direction. These are good defaults for ordinar
   November"). Failures get the care of successes: a failed payment says what happened, that the
   money is safe, what to do next, and has a contact button. Offline says what still works.
   Break it on purpose before you ship: go offline mid-flow, fail a payment, empty every list.
-- **Flows:** ask for the minimum, branch on answers, show 2 of 4, Back after the first step.
+- **Flows:** ask for the minimum, branch on answers, show how far along they are
+  from the first step on, Back after it.
 - **Hover, focus-visible, active, selected and disabled** on every interactive element.
 
 ## Controls that hold their shape
@@ -147,9 +151,8 @@ People remember an app by its best moment and how it ends. Write the moments int
   build that screen in front of them. The first try never dead-ends: a sample result, a preview.
 - **Waits** name their steps (Uploading, Transcribing, Mixing) with real progress; never a bare
   spinner past two seconds.
-- **Money:** a paywall comes after they've felt the value. It says when they're charged, how
-  much and how to cancel; a trial shows its timeline and "Nothing to pay today". One plan, two
-  at most, a visible close, Restore. Never blur their own content as bait.
+- **Money:** a paywall comes after they've felt the value; its screen is in `mobile.md`, on the web
+  too. Never blur their own content as bait.
 - **Progress:** toward a goal they chose; streaks they can pause; a missed day is neutral, never
   red. Small, winnable comparisons over one global board.
 - **Question the category:** a list is wrong for people who struggle to read lists, typing a

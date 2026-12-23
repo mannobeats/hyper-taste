@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "hyper-taste",
-      "version": "4.4.0",
+      "version": "4.5.0",
       "source": "./",
       "description": "Every Hyper Taste skill in one install: plan, design and build apps for the Mac, the web and phones without slop - from brief to shipped, reusing what exists.",
       "homepage": "https://github.com/mannobeats/hyper-taste",
@@ -252,7 +252,7 @@
     },
     {
       "name": "ui-director",
-      "version": "4.1.0",
+      "version": "4.2.0",
       "source": "./",
       "description": "Art direction for web and phone interfaces, from the idea to a result checked in a real browser or simulator.",
       "homepage": "https://github.com/mannobeats/hyper-taste/tree/main/skills/ui-director",

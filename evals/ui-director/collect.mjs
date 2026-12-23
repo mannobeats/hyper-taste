@@ -3,7 +3,7 @@
 // Usage: node evals/ui-director/collect.mjs [result.json]   (default: the newest results/*/aggregate-result.json)
 // Each arm's page.html is copied into results/<run>/pages/<case>/ from the run's --keep-temp
 // directories (their sealed home/ is opened read-only with chmod, as the eval CLI suggests).
-import { existsSync, readFileSync, readdirSync, writeFileSync, mkdirSync, copyFileSync, chmodSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync, mkdirSync, chmodSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
 const here = resolve(import.meta.dirname);
@@ -33,7 +33,9 @@ function savePage(c, armName, file) {
   try { chmodSync(root, 0o700); chmodSync(join(root, 'sealed'), 0o700); } catch {}
   if (!existsSync(src)) return;
   mkdirSync(join(results, id, 'pages', c.name), { recursive: true });
-  copyFileSync(src, dest);
+  // Pair pages link the shared tokens.css and pair.js next to them; point those at docs/.
+  const shared = '../../../../../../docs/ui-director/pairs/';
+  writeFileSync(dest, readFileSync(src, 'utf8').replace(/"(?:\.\.\/)?(tokens\.css|pair\.js)"/g, `"${shared}$1"`));
 }
 
 const cases = run.cases.map((c) => {

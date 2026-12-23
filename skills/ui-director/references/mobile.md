@@ -18,7 +18,8 @@ Platform: <iOS | Android | both, one language per app>. Stack: <SwiftUI | Compos
 ## The first screen answers the question
 
 - **The answer as the title or the first line,** in the words the person would use to tell a
-  friend. Not a greeting, not four stat tiles.
+  friend. The verdict, not the reading: what the numbers mean for them, and when. Not a greeting,
+  not four stat tiles.
 - **Then the key object, drawn** from its own data. The largest thing on the screen.
 - **Then the list people act on,** with the one action that matters on each row.
 - **One primary action,** labeled, in the bottom third where the thumb is. Never a floating
@@ -45,6 +46,15 @@ Design at 390 × 844 (check 375 and 430). All sizes in points.
   much, then the detail), separators inset to the text.
 - **Keyboard:** the right `type`, `inputmode` and `autocomplete`; the primary action stays above
   the keyboard; Return moves to the next field.
+
+## A paywall
+
+- **Show what they get:** the product's own result, not a list of features.
+- **One plan on the screen, two at most.** Comparing plans is what feels pushy. Recommend one and
+  keep the rest behind "Other plans", so nothing on sale is lost.
+- **Say what happens next:** "Nothing to pay today" when it's true, a timeline of the trial with
+  the day they're charged, how much and how to cancel, at reading size.
+- **A close button they can see,** and Restore purchases.
 
 ## Platform conventions
 

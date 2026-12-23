@@ -7,4 +7,4 @@ allowed_tools: [Read, Glob, Grep, Skill]
 plugins: ["../../../skills/ui-director"]
 ---
 
-page.html is the home screen of our sailing club's phone app. It feels generic. Make it great, editing the file in place.
+page.html is the home screen of our sailing club's phone app. It feels generic. Members open it to see if and when they can sail: today it's good from 11 to 3, with the wind peaking at 14 knots around 1. Make it great, editing the file in place.

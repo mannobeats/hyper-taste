@@ -1,6 +1,6 @@
 ---
 name: ui-director
-description: Art direction for web and phone interfaces, from the idea to a result checked in a real browser or simulator. Use when building or redesigning a landing page, product site, dashboard, app screen or phone app, when the user says "make it premium" or "it looks off", or when auditing a UI's design. Native macOS windows (SwiftUI, Electron, Tauri) follow mac-design for their chrome; this skill still directs their content.
+description: Art direction for web and phone interfaces, from the idea to a result checked in a real browser or simulator. Use when building, redesigning or fixing anything people see, from a landing page, dashboard or phone app down to one table, toolbar, card, settings panel or dark theme; when the user says it looks off, harsh, boxy, cluttered or generic, is hard to read or confusing, or should be cleaner or premium; or when auditing a UI's design. Native macOS windows (SwiftUI, Electron, Tauri) follow mac-design for their chrome; this skill still directs their content.
 ---
 
 # UI Director
@@ -93,14 +93,17 @@ Good starting points. Break any of them when the direction gives a reason from t
 
 - **Space:** a 4px grid. Two spacing values for a page: one between sections, one between blocks.
   Everything aligns to an edge another block uses. Centered means centered.
-- **Type:** two families at most. A display face only with a reason. Tabular numbers, balanced
-  headings, sentence case. At most about 9 text sizes under 30px.
+- **Type:** two families at most. A display face only with a reason. Tabular numbers in columns,
+  balanced headings, sentence case. At most about 9 text sizes under 30px. On the web, load the
+  face you chose: one that ships only on Apple devices (Avenir Next, Gill Sans) is a different
+  design for everyone else.
 - **Color:** neutrals do the structure, one accent goes to what acts or is selected, red means
   failed or destructive. Dark mode is its own palette, not an inversion.
 - **Shape:** one radius family, nested corners concentric (inner = outer minus padding). Hairline
   edges, shadows tinted to the ground.
 - **Emphasis is a difference:** quiet the neighbors. Color only what changed, is selected or
-  needs attention. One primary action per view.
+  needs attention. A number that rose as expected is ordinary: no green for up, in text or in a
+  chart. One primary action per view.
 - **Words:** say what it does in the words people use. Buttons name the action in 1–3 words.
   Errors say what happened and what to do, next to the cause.
 
@@ -118,10 +121,10 @@ What reads as generated. Each one tells the viewer nobody chose anything.
 - Uppercase tracked labels over every section, "01 /" numbering, arrows on every button.
 - Buzzwords: elevate, seamless, unleash, empower, supercharge, leverage, effortless.
 - The category's stock palette: violet for AI, navy for finance, green for climate.
-- What models reach for now that the glow is out: Geist, Inter or Familjen Grotesk without a
-  reason; near-black, cream, or a pale cool gray, blue or green ground; mono labels; one bright
-  "signal" accent. Fine when the brand already has them or the direction earns them. Otherwise
-  choose again.
+- What models reach for now that the glow is out: Geist, Inter, Avenir Next or Familjen
+  Grotesk without a reason; near-black, cream, or a pale cool gray, blue or green ground; mono
+  labels; one bright "signal" accent. Fine when the brand already has them or the direction
+  earns them. Otherwise choose again.
 - The tasteful empty page: fine type and rules on a flat ground, nothing drawn, nothing to save.
 
 ## Done when
